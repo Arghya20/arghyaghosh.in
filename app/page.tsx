@@ -27,7 +27,7 @@ export default function Home() {
         <div className="header-badge">Hey, I'm Arghya 👋</div>
         <h1 className="main-title">Something Cool is Coming</h1>
         <p className="subtitle">
-          Building my corner of the internet. Big things take time, and this one's worth the wait.
+          Crafting a digital space to share my journey and creations. Stay tuned for what's next!
         </p>
 
         <div className="progress-container">
